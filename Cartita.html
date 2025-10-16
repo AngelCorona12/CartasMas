@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="Cartitaaa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para mi Solecito 💕</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom, #ffc0cb, #f8a9b8);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      overflow: hidden;
+    }
+
+    .container {
+      background-color: white;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      max-width: 600px;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      color: #ff2d89;
+      font-size: 28px;
+    }
+
+    p {
+      color: #333;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: #ff2d89;
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 25px;
+      cursor: pointer;
+      margin: 10px;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #ff66a3;
+      transform: scale(1.05);
+    }
+
+    .heart {
+      position: absolute;
+      color: #ff66a3;
+      font-size: 24px;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.7;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-800px) scale(1.5);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Hola mi Bonita, ¿Cómo has estado? 🤍</h1>
+    <p>Disculpame por hacer esto, es que no se me ocurrió otra manera más
+    para poder hacerte algo bonito, e igual también hacerlo por mi carrera,
+    quería darte este detalle 🥺</p>
+
+    <p>Quiero arreglar todo, que esta vez funcione y sea lo mejor que
+    suceda. Me gustaría hacerlo como se debe 💕</p>
+
+    <p>Espero y quieras, elige tu respuesta por favor 💞</p>
+
+    <button onclick="aceptar()">Aceptooo 💕</button>
+    <button onclick="noAceptar()">No Acepto 💔</button>
+  </div>
+
+  <script>
+    // Función para corazones flotantes
+    function crearCorazon() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.textContent = "💗";
+      document.body.appendChild(heart);
+
+      const left = Math.random() * window.innerWidth;
+      heart.style.left = `${left}px`;
+      heart.style.animationDuration = 4 + Math.random() * 4 + "s";
+
+      setTimeout(() => heart.remove(), 8000);
+    }
+
+    setInterval(crearCorazon, 600);
+
+    function aceptar() {
+      alert("Gracias por esta respuesta, prometo darlo todo para que funcione❤️‍🩹");
+      window.open('https://mail.google.com/mail/?view=cm&fs=1&to=angelcoronamoreno891@gmail.com&su=Respuesta%20de%20Solecito&body=He%20elegido%20SI%20💕', '_blank');
+    }
+
+    function noAceptar() {
+      alert("Esta bien, si eso es lo que quieres, lo respeto y no te volvere a molestar, no te preocupues.");
+      window.open('https://mail.google.com/mail/?view=cm&fs=1&to=angelcoronamoreno891@gmail.com&su=Respuesta%20de%20Solecito&body=He%20elegido%20NO%20💔', '_blank');
+    }
+  </script>
+</body>
+</html>
